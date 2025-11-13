@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+
+{% block title %}Gourmet Catering - Premium Event Catering Services{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <h1 class="hero-title">Exceptional Catering for Unforgettable Events</h1>
+        <p class="hero-subtitle">From intimate gatherings to grand celebrations, we bring culinary excellence to your special occasions</p>
+        <div class="hero-buttons">
+            <a href="{{ url_for('menu') }}" class="btn btn-primary">View Our Menu</a>
+            <a href="{{ url_for('contact') }}" class="btn btn-secondary">Get a Quote</a>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="section-header">
+            <h2>Welcome to Gourmet Catering</h2>
+            <p>Where Passion Meets Perfection</p>
+        </div>
+        
+        <div class="about-content">
+            <p class="lead-text">
+                At Gourmet Catering, we believe that exceptional food is the heart of every memorable event. 
+                With over 15 years of experience, our talented culinary team crafts exquisite dishes using 
+                the finest ingredients, ensuring your guests enjoy an unforgettable dining experience.
+            </p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🍽️</div>
+                <h3>Custom Menus</h3>
+                <p>Tailored menus designed to match your event's theme and your guests' preferences</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">👨‍🍳</div>
+                <h3>Expert Chefs</h3>
+                <p>Award-winning chefs with decades of combined culinary expertise</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🌟</div>
+                <h3>Premium Quality</h3>
+                <p>Only the freshest, locally-sourced ingredients for exceptional taste</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎉</div>
+                <h3>Full Service</h3>
+                <p>Complete event catering from setup to cleanup, stress-free for you</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section-alt">
+    <div class="container">
+        <div class="section-header">
+            <h2>Perfect for Every Occasion</h2>
+            <p>We cater to all types of events</p>
+        </div>
+        
+        <div class="occasions-grid">
+            <div class="occasion-card">
+                <h3>Weddings</h3>
+                <p>Make your special day even more memorable with our elegant wedding catering services</p>
+            </div>
+            <div class="occasion-card">
+                <h3>Corporate Events</h3>
+                <p>Impress clients and colleagues with professional catering for meetings and conferences</p>
+            </div>
+            <div class="occasion-card">
+                <h3>Private Parties</h3>
+                <p>Celebrate birthdays, anniversaries, and milestones with delicious food</p>
+            </div>
+            <div class="occasion-card">
+                <h3>Social Gatherings</h3>
+                <p>From casual get-togethers to formal dinners, we've got you covered</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-section">
+    <div class="container">
+        <h2>Ready to Plan Your Event?</h2>
+        <p>Let's create an unforgettable culinary experience together</p>
+        <a href="{{ url_for('contact') }}" class="btn btn-primary btn-large">Contact Us Today</a>
+    </div>
+</section>
+{% endblock %}
